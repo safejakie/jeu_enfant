@@ -1,0 +1,27 @@
+body{background-color:azure;display:flex;justify-content:center;align-items:center;height:100vh;font-family:sans-serif;margin:0;}
+.tenter { display: none !important; }
+.carte { background: white; padding: 40px; border-radius: 20px; text-align: center; box-shadow: 0 10px 20px rgba(0,0,0,0.1); }
+#figure { display: flex; gap: 20px; margin-top: 20px; justify-content: center; flex-wrap: wrap; }
+#color {color:red;font-weight:bold;}
+#kids {color:yellow;font-weight:bold;}
+
+/* Formes */
+.forme { cursor: pointer; transition: 0.2s; }
+.rond { width: 100px; height: 100px; border-radius: 50%; }
+.carre { width: 100px; height: 100px; border-radius: 10px; }
+.rectangle { width: 150px; height: 90px; border-radius: 10px; }
+.triangle { width: 0; height: 0; border-left: 50px solid transparent; border-right: 50px solid transparent; border-bottom: 100px solid; }
+
+#vie p{font-size:24px;color:#2d3436;font-weight:bold;text-shadow:1px 1px 0 white;margin-bottom:20px;}
+
+/* Couleurs */
+.blue { background-color: #3498db; }
+.red { background-color: #e74c3c; }
+.green { background-color: #2ecc71; }
+.yellow { background-color: #f1c40f; }
+.tri-blue { border-bottom-color: #3498db; }
+.tri-red { border-bottom-color: #e74c3c; }
+.tri-green { border-bottom-color: #2ecc71; }
+.tri-yellow { border-bottom-color: #f1c40f; }
+
+button { padding: 15px 30px; font-size: 1.2rem; cursor: pointer; background: #27ae60; color: white; border: none; border-radius: 10px; }

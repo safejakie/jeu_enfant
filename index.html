@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Jeu des Couleurs</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="bienvenue">
+        <div id="ecran-accueil" class="carte">
+            <h1>Bienvenue sur <span id="color">C</span>olor<span id="kids">K</span>ids!</h1>
+            <button id="start-btn">JOUER</button>
+        </div>
+
+        <div id="vie" class="tenter">
+            <p>Tentatives : <span id="vies">3</span></p>
+            <div id="figure"></div>
+        </div>
+
+        <div id="rejouer" class="tenter">
+            <div class="carte">
+                <h2 id="status"></h2>
+                <button onclick="location.reload()">Rejouer</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
